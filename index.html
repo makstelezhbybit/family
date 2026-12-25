@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>Тележенко и Щербаковы</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600;700&family=Podkova:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#8fd3f2,#152452);--ink:light-dark(#1b1430,#fff3dc);--card:light-dark(#fffdf7,#0d1736);--dad:#ff9068;--mom:#ffd34d;--red:light-dark(#b3260f,#ff9f82);--f1:light-dark(#e9a920,#7d5712);--f2:light-dark(#f6c445,#936a1b);--none:light-dark(#c9eafa,#22356f);--dk:#1b1430}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Podkova,Rockwell,Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:3px}img{display:block;max-width:100%;height:auto}
+.band{padding:clamp(36px,5vw,68px) max(16px,calc((100vw - 1240px)/2),4vw)}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:2px solid currentColor;border-radius:8px;background:none;padding:6px 14px;font-weight:600}
+button[aria-pressed=true]{background:var(--ink);color:var(--card);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+
+<style>
+.top{padding-top:18px;padding-bottom:0}nav{display:flex;gap:20px;overflow-x:auto;padding:6px 0 14px}nav a{flex:none;font-weight:600;padding:8px 0}
+.head{display:grid;gap:18px;margin:14px 0 28px}.head p{margin-top:10px}
+.tools{display:flex;gap:10px;flex-wrap:wrap}.find{position:relative;flex:1 1 200px}.find input{width:100%;height:44px;font-size:16px;border:2px solid var(--ink);border-radius:8px;background:var(--card);padding:0 12px}.find input::placeholder{color:inherit;opacity:.75}
+#hits{position:absolute;z-index:5;top:48px;left:0;right:0;background:var(--card);border-radius:8px;box-shadow:0 8px 24px #0005;display:grid;max-height:300px;overflow:auto}#hits button{border:0;text-align:left;border-radius:0}#hits button:hover{background:var(--none)}#hits p{padding:12px 14px}
+.main{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px;align-items:end}
+#fan{display:block;width:100%;height:auto;overflow:visible}#fan g{cursor:pointer;outline:none}#fan path{stroke:var(--sky);stroke-width:4;transition:opacity .2s}
+#fan .q path{fill:var(--none)}#fan .v path{stroke-dasharray:9 7;stroke:var(--dk);stroke-width:2}#fan .q text{fill:var(--ink)}#fan text{fill:var(--dk);font:600 20px "Golos Text",sans-serif;text-anchor:middle;pointer-events:none}
+#fan .off{opacity:.22}#fan .way path{stroke:var(--ink);stroke-width:5;stroke-dasharray:none}#fan .on path{fill:var(--card);stroke:var(--red);stroke-width:7;stroke-dasharray:none}#fan .on text{fill:var(--ink)}#fan g:focus-visible path{stroke:var(--red);stroke-width:8}
+#panel{background:var(--card);border-radius:14px;padding:22px;margin-bottom:28px;min-height:380px;box-shadow:0 10px 30px #0003}
+#panel h3{font-size:30px;margin:4px 0 2px}#panel p{margin-top:12px}.rel{font-weight:600;color:var(--red)}.note{border-left:0;font-size:15px}
+#ph{margin:14px 0 0}#ph>:is(img,video){display:block;width:100%;height:260px;object-fit:contain;border-radius:8px;background:light-dark(#efe6d2,#1c2a57)}.th{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.th button{flex:none;width:50px;min-height:0;height:56px;padding:0;border:2px solid transparent;overflow:hidden}.th button[aria-pressed=true]{border-color:var(--red);background:none}.th button{position:relative}.th span{position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:18px;text-shadow:0 0 6px #000,0 0 2px #000}.th img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}.kin{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.kin button{font-size:15px;padding:4px 12px;line-height:1.25;text-align:left}.kin small{display:block;font-size:13px;font-weight:400}
+.sides{display:flex;justify-content:space-between;font-weight:700;margin-top:8px;padding-bottom:8px}
+.field{display:block;width:100%;height:clamp(60px,9vw,120px);margin-top:-2px}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}#panel{min-height:0}}
+@media(max-width:620px){.fanbox{margin-inline:-16px}.sides{padding-inline:16px}}
+</style>
+<header class="band top" id="tree">
+<nav aria-label="Разделы"><a href="#tree">Древо</a><a href="#all">Вся семья</a><a href="#years">Годы</a><a href="#places">Места</a><a href="#stories">Истории</a><a href="#asks">Что ищем</a></nav>
+<div class="main"><div><div class="head"><div><h1>Тележенко и Щербаковы</h1><p>Пять поколений одной семьи. Слева Тележенко, справа Щербаковы, чем дальше от центра, тем старше поколение. Нажми на любого.</p></div>
+<div class="tools"><div class="find"><input id="q" type="search" autocomplete="off" placeholder="Найти по имени" aria-label="Найти по имени"><div id="hits"></div></div><button id="sure" aria-pressed="false">Только подтверждённые</button></div></div>
+<div class="fanbox"><svg id="fan" viewBox="0 0 1100 556" role="group" aria-label="Веер поколений семьи"></svg></div></div>
+<aside id="panel" aria-live="polite"></aside></div>
+</header>
+<svg class="field" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" id="field"></svg>
+
+<style>
+#all{background:var(--card)}.gen{margin-top:30px}.gen h3{margin-bottom:12px}.ppl{display:grid;grid-template-columns:repeat(auto-fill,minmax(138px,1fr));gap:18px 14px}
+.ppl button{border:0;border-radius:10px;padding:0;text-align:left;display:grid;align-content:start;line-height:1.2;font-size:16px}.ppl .pic{display:grid;place-items:center;aspect-ratio:5/6;border-radius:10px;overflow:hidden;margin-bottom:8px;font:700 54px Podkova,serif;color:#1b1430}.ppl img{width:100%;height:100%;object-fit:cover}.ppl small{font-size:14px;font-weight:400;margin-top:2px}.ppl button:hover .pic{outline:3px solid var(--red)}
+@media(max-width:620px){.ppl{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 10px}.ppl button{font-size:15px}.ppl small{font-size:13px}}
+</style>
+<section class="band" id="all"><h2>Вся семья</h2><div id="gens"></div></section>
+
+<style>
+#years{background:var(--f2)}.now{display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center;margin:20px 0 26px}.now output{font:700 clamp(54px,9vw,96px)/.9 Podkova,serif}
+input[type=range]{width:100%;height:44px;accent-color:var(--red);padding:0}
+.life{display:grid;grid-template-columns:minmax(96px,170px) minmax(0,1fr);gap:4px 12px;align-items:center}.life button{border:0;padding:4px 0;text-align:left;line-height:1.2;font-size:15px}
+.track{position:relative;height:36px;background:light-dark(#fff8,#0004);border-radius:4px}.track i{position:absolute;inset-block:0;border-radius:4px;background:var(--ink);opacity:.35}.track.live i{opacity:1}.life small{display:block;font-size:14px;font-weight:400;min-height:1.2em}.track::after{content:"";position:absolute;inset-block:-3px;left:var(--x);width:3px;background:var(--red)}
+.saying{font-weight:600;min-height:3.1em}
+</style>
+<section class="band" id="years"><h2>Кто жил в этом году</h2>
+<div class="now"><output id="yo" for="yr">1943</output><input id="yr" type="range" min="1895" max="2026" value="1943" aria-label="Год"></div>
+<p class="saying" id="say"></p><div class="life" id="life" style="margin-top:18px"></div>
+<p class="note" style="margin-top:18px">Здесь только те, у кого известен год рождения. Возраст посчитан по году, без учёта месяца. Пётр и Пантелей - пока версия.</p></section>
+
+<style>
+#places{background:light-dark(#1f5d3a,#0c2c1c);color:#fff8e6;--ink:#fff8e6;--card:#12391f;--red:#ffd34d}
+.rail{overflow-x:auto;margin-top:22px}.line{position:relative;min-width:1040px;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));padding-top:86px}
+.line::before{content:"";position:absolute;left:0;right:0;top:74px;height:12px;border-block:3px solid #fff8e6;background:repeating-linear-gradient(90deg,#fff8e6 0 4px,transparent 4px 20px)}
+#loco{position:absolute;top:22px;left:0;width:92px;transition:transform .7s ease}
+.line button{border:0;border-radius:0 0 8px 8px;padding:12px 6px;line-height:1.2;font-size:16px}.line button[aria-pressed=true]{background:#ffd34d;color:#1b1430}
+#pl{margin-top:22px;min-height:150px}#pl p{margin-top:10px}
+</style>
+<section class="band" id="places"><h2>Семейная железная дорога</h2><p style="margin-top:12px">Михаил Иващенко водил поезда, а Александр и Татьяна, вроде бы, познакомились на стройке БАМа. Станции стоят с запада на восток, расстояния условные.</p>
+<div class="rail" tabindex="0" role="region" aria-label="Станции"><div class="line" id="line"><svg id="loco" viewBox="0 0 92 54" aria-hidden="true"><path d="M8 12h30v28H8zM38 20h38q8 0 8 10v10H38z" fill="#ff9068"/><path d="M8 32h76v8H8z" fill="#c9502c"/><path d="M4 7h38v6H4zM62 6h10v14H62zM59 3h16v5H59z" fill="#1b1430"/><path d="M15 18h16v11H15z" fill="#c9eafa"/><path d="M84 36l7 9H78v-9z" fill="#ffd34d"/><g fill="#1b1430" stroke="#fff8e6" stroke-width="2"><circle cx="20" cy="43" r="9"/><circle cx="44" cy="43" r="9"/><circle cx="68" cy="45" r="7"/></g></svg></div></div>
+<div id="pl" aria-live="polite"></div></section>
+
+<style>
+#stories{background:var(--card)}.st{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(28px,4vw,52px) clamp(20px,3vw,40px);margin-top:30px}
+.st article{grid-column:span 6;display:flex;flex-direction:column;align-items:flex-start;gap:12px}.st .big{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.st .big>div{display:grid;gap:14px;justify-items:start}.st figure{margin:0}.st figure img{width:100%;border-radius:10px}.st article:not(.big) figure :is(img,video){display:block;width:auto;max-width:100%;height:clamp(380px,46vw,540px);border-radius:10px}figcaption{font-size:14px;margin-top:8px}
+blockquote{margin:0;font:700 clamp(24px,3.4vw,38px)/1.2 Podkova,serif}.st .b2{font-size:clamp(21px,2.3vw,27px)}
+.st .ls figure{width:100%;max-width:none!important}.st article.ls:not(.big) figure :is(img,video){width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.st article.f32:not(.big) figure img{aspect-ratio:3/2}.st .w{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}.st .w figure{max-width:none}
+@media(max-width:680px){.st article,.st .big{grid-column:1/-1}.st .big,.st .w{grid-template-columns:minmax(0,1fr)}.st figure:not(.w figure){max-width:300px}}
+</style>
+<section class="band" id="stories"><h2>Семейные истории</h2><div class="st">
+<article class="big"><figure><img src="svadba.jpg" width="424" height="577" alt="Старое свадебное фото: жених в тёмном костюме и невеста в белом платье и фате"></figure><div><h3>Две подруги и одна свадьба</h3><blockquote>Лидия и Галина дружили в Кропоткине, разъехались, а потом встретились снова и познакомили своих детей.</blockquote><p>Дети - это Наталья и Игорь. На снимке их свадьба. Подруги встретились, кажется, случайно.</p><button data-go="6">Игорь в древе</button></div></article>
+<article class="big w"><figure><img src="chetyre.jpg" width="960" height="702" alt="Студийное фото: две женщины стоят, перед ними молодой военный в фуражке, малыш и молодая женщина"></figure><div><h3>Четыре поколения</h3><p>Стоят Галина и её мама Зинаида. Впереди сын Галины Игорь в лётной фуражке, маленький Сергей и Наталья.</p><p>Сергей родился в октябре 1980 года, так что снимку, вероятно, больше сорока лет.</p><button data-go="13">Галина в древе</button><button data-go="27">Зинаида в древе</button></div></article>
+<article class="big w"><figure><img src="valentin.jpg" width="960" height="702" alt="Трое мужчин в комнате с деревянной кроватью: пожилой впереди, двое помоложе за ним"></figure><div><h3>Трое Щербаковых</h3><p>В центре Валентин, слева его сын Игорь, справа внук Сергей.</p><button data-go="12">Валентин в древе</button></div></article>
+<article class="big w"><figure><img src="kabina.jpg" width="1226" height="920" alt="Молодой лётчик в шлемофоне сидит в открытой кабине самолёта"></figure><div><h3>Игорь в кабине</h3><p>Игорь был военным лётчиком и обучал курсантов.</p><img src="samolet.jpg" width="1024" height="608" alt="Старое фото: шестеро мужчин в лётных комбинезонах стоят у реактивного самолёта" style="width:100%;height:auto;border-radius:10px"><p>А это он среди товарищей, видимо, на службе.</p><button data-go="6">Игорь в древе</button></div></article>
+<article class="big w"><figure><img src="kover-cvet.jpg" width="1256" height="808" alt="Старое фото у ковра: мальчик, женщина с пышной причёской, мужчина в рубашке с погонами и маленькая девочка"></figure><div><h3>Щербаковы у ковра</h3><p>Слева направо: Сергей, Наталья, Игорь в военной форме и маленькая Марина.</p><button data-go="6">Игорь в древе</button></div></article>
+<article class="big w"><figure><img src="sasha.jpg" width="1635" height="920" alt="Максим и Александр сидят в обнимку на диване, за ними ковёр"></figure><div><h3>Дед Саша</h3><blockquote class="b2">Ночью дед вышел покурить, а я испугался, что я в квартире один. Ходил в ужасе, а потом увидел его на балконе.</blockquote><p>Внук Максим вспоминает Александра Николаевича.</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%"><img src="begemot.jpg" width="920" height="920" alt="Мальчик сидит на бронзовом бегемоте, рядом стоит Александр" style="width:100%;height:auto;border-radius:10px"><img src="begemot2.jpg" width="920" height="920" alt="Полина в розовом костюме сидит на бегемоте, рядом Александр" style="width:100%;height:auto;border-radius:10px"></div><p>Максим, Полина и дедушка у бронзового бегемота. Судя по киноафишам за спиной, это весна 2016 года.</p><button data-go="4">Александр в древе</button></div></article>
+<article class="big w"><figure><video src="rolly.mp4" poster="rolly.jpg" controls playsinline preload="none" aria-label="Александр ест роллы палочками на кухне" style="width:100%;aspect-ratio:16/9;border-radius:12px;display:block"></video></figure><div><h3>Дед Саша и роллы</h3><p>Кухня, вечер 4 апреля 2018 года. Александр управляется с палочками, пробует ролл и добирается до имбиря. Видео со звуком, 56 секунд.</p><button data-go="4">Александр в древе</button></div></article>
+<article class="big"><figure><img src="nikolay2.jpg" width="500" height="667" alt="Николай Петрович дома, рядом женщины"><figcaption>Апрель 2025 года. Фото: Минтруда Омской области</figcaption></figure><div><h3>Николай Петрович и конь</h3><blockquote>Выглядел он хорошо, на коня запрыгивал, очень активный был.</blockquote><p>Вспоминает правнук Максим. Родные приезжали в гости, вроде бы, в июле 2015 года, Николаю Петровичу было 87.</p><p>Он пошёл в колхоз ещё до войны и <a href="http://tavrichnews.ru/index.php/novosti-regiona/8507-vitalij-khotsenko-vruchil-yubilejnye-medali-veteranam-velikoj-otechestvennoj-vojny">проработал 40 лет</a>. Среди наград есть медаль <a href="https://bk55.ru/news/article/244304/">«За освоение целинных земель»</a>.</p><button data-go="8">Николай в древе</button></div></article>
+<article><figure><img src="deti.jpg" width="433" height="577" alt="Женщина с тёмными волосами обнимает маленькую девочку и мальчика, старое цветное фото"></figure><h3>Наталья с детьми</h3><p>На руках маленькая Марина, рядом её брат Сергей.</p><button data-go="ser">Сергей в древе</button></article>
+<article><figure><video src="gory.mp4" poster="poster.jpg" width="720" height="1280" controls playsinline preload="none" aria-label="Дмитрий и Максим смеются в зимних горах"></video></figure><h3>Зима в Архызе</h3><p>Дмитрий и Максим, 7 января 2021 года. Видео со звуком, 8 секунд.</p><button data-go="2">Дмитрий в древе</button></article>
+<article class="big w"><figure><img src="yascher.jpg" width="1035" height="690" alt="Мальчик улыбается, на его шапке сидит ящерица, Наталья смотрит на неё с опаской"></figure><div><h3>Ящерица на шапке</h3><p>Максим улыбается, Наталья поглядывает на гостью с сомнением.</p><button data-go="7">Наталья в древе</button></div></article>
+<article class="big w"><figure><img src="klass9.jpg" width="1226" height="920" alt="Пятеро родных у входа в школу, выпускник с красной лентой"></figure><div><h3>Девятый класс позади</h3><p>19 июня 2020 года, выпускной Максима после 9 класса.</p><button data-go="max">Максим в древе</button></div></article>
+<article class="big w"><figure><img src="vypusk.jpg" width="1226" height="920" alt="Четверо стоят в ряд перед шарами: Дмитрий, Максим в костюме, Наталья с документами в руках и Игорь"></figure><div><h3>Выпускной, 2022 год</h3><p>Максим окончил школу. Рядом Дмитрий, Наталья и Игорь, а документы держит Наталья.</p><button data-go="max">Максим в древе</button></div></article>
+<article class="ls f32"><figure><img src="rodnya.jpg" width="1380" height="920" alt="Старое фото: десять человек в комнате с ковром и сервантом, пятеро стоят, пятеро сидят на диване"></figure><h3>Вся родня в сборе</h3><p>Старый снимок у ковра и серванта. Имена ещё подпишем.</p></article>
+<article class="ls f32"><figure><img src="shary.jpg" width="1380" height="920" alt="Четверо взрослых и двое детей на празднике среди шаров"></figure><h3>Праздник с шарами</h3><p>Большие и маленькие на одном снимке. Имена ещё подпишем.</p></article>
+<article class="ls"><figure><video src="ded.mp4" poster="ded.jpg" width="960" height="540" controls playsinline preload="none" aria-label="Игорь шутит за столом, Наталья смеётся"></video></figure><h3>Игорь шутит, Наталья держится</h3><p>Чаепитие, 4 августа 2022 года. Видео со звуком, 23 секунды.</p><button data-go="6">Игорь в древе</button></article>
+<article class="ls"><figure><img src="tir.jpg" width="1047" height="589" alt="Наталья в защитных очках целится из винтовки в тире"></figure><h3>Наталья в тире</h3><p>Целится всерьёз.</p><button data-go="7">Наталья в древе</button></article>
+<article class="big w"><figure><img src="lustra.jpg" width="1380" height="920" alt="Четверо нарядных людей стоят в гостиной под большой люстрой"></figure><div><h3>Под большой люстрой</h3><p>Старый снимок в нарядной комнате. Имена ещё подпишем.</p></div></article>
+<article class="big"><figure><img src="dedpol.jpg" width="690" height="920" alt="Игорь с седой бородой и внучка Полина в белом фартуке с голубой лентой"></figure><div><h3>Дедушка и внуки</h3><img src="vnuki.jpg" width="732" height="440" alt="Игорь держит на коленях маленьких Полину и Максима" style="width:min(100%,440px);border-radius:10px"><p>17 октября 2009 года у Игоря на коленях Полина и Максим: ей девять месяцев, ему почти пять. А на снимке рядом она уже взрослая, в белом фартуке и с лентой.</p><button data-go="pol">Полина в древе</button></div></article>
+<article class="big w"><figure><img src="liza.jpg" width="1384" height="920" alt="Игорь держит на руках маленькую Лизу в белом платке, рядом стволы сосен"></figure><div><h3>Игорь и Лиза</h3><img src="liza2.jpg" width="1384" height="920" alt="Игорь с Лизой на руках среди сосен на зелёной траве" style="width:100%;height:auto;border-radius:10px"><p>Прогулка среди сосен. Елизавета - дочь Сергея и внучка Игоря.</p><button data-go="liz">Елизавета в древе</button></div></article>
+<article class="big"><figure><img src="igomar.jpg" width="683" height="920" alt="Игорь в синем халате и Марина в кожаной куртке у бревенчатого дома"></figure><div><h3>Отец и дочь</h3><p>Игорь и Марина во дворе у бревенчатого дома.</p><button data-go="3">Марина в древе</button></div></article>
+<article class="big w"><figure><img src="cvety.jpg" width="1226" height="920" alt="Марина и Наталья улыбаются, перед ними два больших букета"></figure><div><h3>Два букета</h3><p>Марина и её мама Наталья.</p><button data-go="3">Марина в древе</button></div></article>
+<article class="big w"><figure><img src="selfi4.jpg" width="1226" height="920" alt="Селфи четверых за столом, на стене лампа и букет роз"></figure><div><h3>Селфи за столом</h3><p>Слева направо: Марина, Максим, Игорь и Сергей.</p><button data-go="ser">Сергей в древе</button></div></article>
+<article class="big w"><figure><img src="dr.jpg" width="1226" height="920" alt="Семья за праздничным столом"></figure><div><h3>За большим столом</h3><p>2021 год, повод - день рождения Максима. Собралась вся компания.</p></div></article>
+<article><h3>Разведчик из Ксеньевки</h3><p>Пётр Васильевич Тележенко в июле 1944 года с двумя товарищами взял «языка» у реки Нарев и получил <a href="https://pamyat-naroda.ru/heroes/podvig-chelovek_nagrazhdenie34937678/">орден Красной Звезды</a>. Возможно, это отец Николая Петровича, но подтверждения пока нет.</p><button data-go="16">Пётр в древе</button></article>
+</div></section>
+
+<style>
+#asks{background:var(--dad);color:var(--dk);--ink:#1b1430;--card:#fffdf7;--red:#7d1605}#ask{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:26px 40px}#ask li{display:grid;gap:8px;align-content:start;justify-items:start}#ask b{font:700 23px/1.15 Podkova,serif}
+footer{background:var(--dk);color:#fff3dc;font-size:15px}footer p+p{margin-top:8px}
+</style>
+<section class="band" id="asks"><h2>Пустые места в веере</h2><p style="margin-top:12px">Каждый ответ открывает новый ряд. Вопрос можно скопировать и отправить родным.</p><ul id="ask"></ul></section>
+<footer class="band"><p>Собрано по рассказам семьи и открытым военным базам. Пунктиром отмечены версии: они построены на отчестве или совпадении в документах.</p><p>Документы: «Память народа», новости Омской области.</p></footer>
+
+<script>{
+const $=i=>document.getElementById(i);
+// n - номер в веере: отец человека n стоит под 2n, мать под 2n+1. v - версия, q - имя неизвестно
+const P={
+1:{n:'Максим и Полина',s:'',t:'Младшее поколение, дети Дмитрия и Марины. В них сошлись обе линии.',g:[['semya.jpg','Полина, Максим, Марина, Наталья и Дмитрий'],['mashet.jpg','Архыз, 7 января 2021']]},
+max:{n:'Максим',s:'Тележенко',y:'2004, Волгоград',a:1,r:'сын Дмитрия и Марины',t:'Старший из детей. Окончил школу в 2022 году.',g:[['gory.jpg','Дмитрий и Максим в Архызе, 7 января 2021. Видео со звуком','gory.mp4'],['vypusk.jpg','Выпускной, 2022: Дмитрий, Максим, Наталья и Игорь'],['dr.jpg','День рождения, 2021 год'],['klass9.jpg','Выпускной после 9 класса, 19 июня 2020'],['vnuki.jpg','Полина, Игорь и Максим, 17 октября 2009'],['sasha.jpg','Максим и Александр'],['begemot.jpg','Максим и Александр у бронзового бегемота'],['yascher.jpg','Наталья, Максим и ящерица'],['vmeste.jpg','Дмитрий и Максим'],['semya.jpg','Полина, Максим, Марина, Наталья и Дмитрий'],['selfi4.jpg','Марина, Максим, Игорь и Сергей']]},
+2:{n:'Дмитрий Александрович',s:'Тележенко',t:'Инженер-строитель, дороги и мосты. Родился, вероятно, в Исилькуле.',g:[['papa3.jpg'],['papa4.jpg'],['papa2.jpg'],['papa.jpg'],['vypusk.jpg','Выпускной, 2022: Дмитрий, Максим, Наталья и Игорь'],['vmeste.jpg','Дмитрий и Максим'],['gory.jpg','Дмитрий и Максим в Архызе, 7 января 2021. Видео со звуком','gory.mp4']]},
+3:{n:'Марина Игоревна',s:'Тележенко',t:'В девичестве Щербакова.',g:[['cvety.jpg','Марина и Наталья'],['igomar.jpg','Игорь и Марина'],['mama.jpg'],['mama2.jpg'],['kover-cvet.jpg','Сергей, Наталья, Игорь и Марина'],['deti.jpg','Наталья с детьми, Мариной и Сергеем'],['selfi4.jpg','Марина, Максим, Игорь и Сергей']]},
+4:{n:'Александр Николаевич',s:'Тележенко',f:'Саша',y:'умер 10 августа 2025',t:'С Татьяной познакомился, вроде бы, на строительстве БАМа.',g:[['sasha.jpg','Максим и Александр'],['rolly.jpg','Александр пробует роллы, 4 апреля 2018. Видео со звуком','rolly.mp4'],['begemot.jpg','Максим и Александр у бронзового бегемота'],['begemot2.jpg','Полина и Александр, вероятно, весна 2016']]},
+5:{n:'Татьяна Михайловна',s:'Тележенко',f:'Таня',t:'В девичестве Богуславская.'},
+6:{n:'Игорь Валентинович',s:'Щербаков',f:'Игорь',y:'1957',t:'Военный лётчик, обучал курсантов. Рос, вероятно, в Петрозаводске.',g:[['reka.jpg','Игорь у горной реки'],['igomar.jpg','Игорь и Марина'],['chetyre.jpg','Стоят Галина и Зинаида, впереди Игорь, маленький Сергей и Наталья'],['valentin.jpg','Игорь, Валентин и Сергей'],['kover-cvet.jpg','Сергей, Наталья, Игорь и Марина'],['kabina.jpg','Игорь в кабине самолёта'],['samolet.jpg','Лётная молодость, Игорь среди товарищей'],['svadba.jpg','Свадьба Игоря и Натальи'],['vnuki.jpg','С внуками Полиной и Максимом, 17 октября 2009'],['dedpol.jpg','Игорь с внучкой Полиной'],['liza.jpg','Игорь с внучкой Елизаветой'],['igor2.jpg'],['ded.jpg','За чаем, 4 августа 2022. Видео со звуком','ded.mp4'],['vypusk.jpg','Выпускной, 2022: Дмитрий, Максим, Наталья и Игорь'],['selfi4.jpg','Марина, Максим, Игорь и Сергей']]},
+7:{n:'Наталья Борисовна',s:'Щербакова',f:'Наташа',y:'1960',t:'В девичестве Маляренко. Росла в Кропоткине.',g:[['cvety.jpg','Марина и Наталья'],['svadba.jpg','Свадьба Игоря и Натальи'],['chetyre.jpg','Стоят Галина и Зинаида, впереди Игорь, маленький Сергей и Наталья'],['natasha.jpg','Наталья с зятем Дмитрием'],['kover-cvet.jpg','Сергей, Наталья, Игорь и Марина'],['deti.jpg','Наталья с детьми, Мариной и Сергеем'],['ded.jpg','За чаем, 4 августа 2022. Видео со звуком','ded.mp4'],['yascher.jpg','Наталья, Максим и ящерица'],['tir.jpg','В тире'],['migul.jpg','Наталья с отцом в парке Галицкого, Краснодар'],['vypusk.jpg','Выпускной, 2022: Дмитрий, Максим, Наталья и Игорь'],['semya.jpg','Полина, Максим, Марина, Наталья и Дмитрий']]},
+8:{n:'Николай Петрович',s:'Тележенко',y:'01.02.1928 - лето 2025',t:'Родился в Ксеньевке, жил в Исилькуле. Сержант, ветеран труда, награждён орденом Отечественной войны II степени.',g:[['nikolay.jpg','Апрель 2025. Фото: Минтруда Омской области'],['nikolay2.jpg','Апрель 2025. Фото: Минтруда Омской области']]},
+9:{q:1,t:'Жена Николая Петровича, мама Александра и Любови.'},
+10:{n:'Михаил',s:'Богуславский',t:'Отец Татьяны. Отчество и родные места пока неизвестны.'},
+11:{q:1,t:'Мама Татьяны.'},
+12:{n:'Валентин',s:'Щербаков',t:'Отец Игоря. Отчество пока неизвестно.',g:[['valentin.jpg','Игорь, Валентин и Сергей']]},
+13:{n:'Галина Гавриловна',s:'Щербакова',t:'В девичестве Нечитайло. Жила в Кропоткине, дружила там с Лидией.',g:[['chetyre.jpg','Стоят Галина и Зинаида, впереди Игорь, маленький Сергей и Наталья']]},
+14:{n:'Борис Григорьевич',s:'Маляренко',t:'Родной отец Натальи. Вероятно, из Молодогвардейска. Отчество нужно уточнить.'},
+15:{n:'Лидия Михайловна',s:'Мигуль',t:'В девичестве Иващенко. Жила в Кропоткине.'},
+16:{n:'Пётр Васильевич',s:'Тележенко',v:1,y:'1907 - 1991?',t:'Разведчик, родом из Ксеньевки. Точно известно только, что отца Николая звали Пётр. Что это именно он, пока версия.'},
+26:{n:'Гавриил Игнатьевич',s:'Нечитайло',y:'1910 - 12.03.1943',t:'Имя известно по отчеству дочери. По донесению, красноармеец из Кропоткина с таким именем погиб у хутора Черноерковского. Почти наверняка это он.'},
+27:{n:'Зинаида',s:'Нечитайло',t:'Мама Галины. Возможно, Петровна: так читается имя жены в донесении о Гаврииле.',g:[['chetyre.jpg','Стоят Галина и Зинаида, впереди Игорь, маленький Сергей и Наталья']]},
+28:{n:'Григорий',s:'Маляренко',v:1,t:'Имя взято из отчества Бориса, а оно не точное.'},
+30:{n:'Михаил Андреевич',s:'Иващенко',t:'Машинист. Жил в Кропоткине, свой дом был на улице Красной, вроде бы у базара.'},
+31:{n:'Татьяна',s:'Иващенко',t:'Мама Лидии. Жила в Кропоткине. Девичья фамилия неизвестна.'},
+pol:{n:'Полина Дмитриевна',s:'Тележенко',y:'2008',a:1,r:'дочь Дмитрия и Марины',t:'Младшая из детей.',g:[['dedpol.jpg','Полина с дедушкой Игорем'],['begemot2.jpg','Полина и Александр, вероятно, весна 2016'],['vnuki.jpg','Полина, Игорь и Максим, 17 октября 2009'],['polina.jpg'],['mashet.jpg','Машет рукой в Архызе, 7 января 2021'],['semya.jpg','Полина, Максим, Марина, Наталья и Дмитрий']]},
+ser:{n:'Сергей Игоревич',s:'Щербаков',a:3,r:'брат Марины',y:'1980',t:'Сын Игоря и Натальи.',g:[['kover-cvet.jpg','Сергей, Наталья, Игорь и Марина'],['chetyre.jpg','Стоят Галина и Зинаида, впереди Игорь, маленький Сергей и Наталья'],['valentin.jpg','Игорь, Валентин и Сергей'],['deti.jpg','Наталья с детьми, Мариной и Сергеем'],['selfi4.jpg','Марина, Максим, Игорь и Сергей']]},
+liz:{n:'Елизавета Сергеевна',s:'Щербакова',a:'ser',r:'дочь Сергея',t:'Внучка Игоря и Натальи. Дома её зовут Лиза.',g:[['liza.jpg','Игорь с внучкой Елизаветой'],['liza2.jpg','Игорь с Елизаветой в парке']]},
+lub:{n:'Любовь Николаевна',s:'',a:4,r:'сестра Александра',t:'Дочь Николая Петровича. У неё дочь и внучка, вроде бы Наташа и Лера.'},
+pan:{n:'Пантелей Васильевич',s:'Тележенко',v:1,y:'1897 - 15.01.1945',a:16,r:'возможно, брат Петра',t:'Тоже из Ксеньевки. Умер от ран в Восточной Пруссии.'},
+vas:{n:'Василий',s:'Тележенко',v:1,a:16,r:'возможно, отец Петра',t:'Известен только по отчеству Петра Васильевича.'},
+ign:{n:'Игнатий',s:'Нечитайло',v:1,a:26,r:'отец Гавриила',t:'Известен только по отчеству в донесении.'},
+and:{n:'Андрей',s:'Иващенко',a:30,r:'отец Михаила',t:'Известен по отчеству сына.'},
+alm:{n:'Александр',s:'Мигуль',a:15,r:'муж Лидии Михайловны',t:'Отец Елены, Юрия и Александра.',g:[['migul.jpg','Наталья с отцом в парке Галицкого, Краснодар']]},
+sib:{n:'Елена, Юрий и Александр',s:'Мигуль',a:7,r:'сестра и братья Натальи',t:'Дети Лидии Михайловны и Александра Мигуля.'}};
+const K=['','Максима и Полины','Дмитрия','Марины','Александра','Татьяны','Игоря','Натальи','Николая','жены Николая','Михаила','мамы Татьяны','Валентина','Галины','Бориса','Лидии'];
+const gen=n=>Math.floor(Math.log2(n));
+for(let n=1;n<32;n++){const p=P[n]??={q:1,t:''};if(n>1)p.r=(n%2?'мама ':'отец ')+K[n>>1];else p.r='младшее поколение';if(p.q)p.t||='Имя пока неизвестно.'}
+const side=n=>n<2?'':n>>gen(n)-1==2?'Линия Тележенко':'Линия Щербаковых';
+const first=p=>/,| и /.test(p.n)?p.n:p.n.split(' ')[0],name=k=>P[k].q?'Неизвестно':first(P[k])+(P[k].s?' '+P[k].s:'');
+let cur=0,sure=false;
+const R=[0,96,196,298,402,546],C=[550,552],small=matchMedia('(max-width:620px)');
+const pt=(r,a)=>[C[0]-r*Math.cos(a),C[1]-r*Math.sin(a)].map(x=>x.toFixed(1)).join(' ');
+const seg=n=>{const g=gen(n),i=n-2**g,w=Math.PI/2**g,a=i*w,b=a+w,r=R[g],o=R[g+1];return g?`M${pt(r,a)}A${r} ${r} 0 0 1 ${pt(r,b)}L${pt(o,b)}A${o} ${o} 0 0 0 ${pt(o,a)}Z`:`M${pt(o,0)}A${o} ${o} 0 0 1 ${pt(o,Math.PI)}Z`};
+const label=n=>{const p=P[n],g=gen(n),i=n-2**g,a=(i+.5)*Math.PI/2**g,sm=small.matches;
+ if(sm&&g>2)return'';
+ const L=p.q?['?']:g==0?['Максим','и Полина']:sm&&g==2?[p.f]:g==1?[first(p)]:[first(p),p.s];
+ const r=g?(R[g]+R[g+1])/2:44,deg=a*180/Math.PI,rad=g==4,room=rad?126:g==3?112:g==2?165:150;
+ const rot=rad?(deg<90?deg:deg-180):deg-90,[x,y]=g?pt(r,a).split(' '):[C[0],C[1]-34],base=sm?(g?40:34):g<1?24:g<2?30:g==2?25:20;
+ return`<g transform="translate(${x} ${y}) rotate(${g?rot:0})">`+L.map((t,k)=>`<text style="font-size:${Math.min(base,room/(t.length*.6)).toFixed(1)}px" y="${((k-(L.length-1)/2)*(sm?36:g?24:28)+7).toFixed(1)}">${t}</text>`).join('')+'</g>'};
+const anc=k=>k===0?0:+k||anc(P[k].a);
+const drawFan=()=>{const on=anc(cur),way=[];for(let x=on;x;x>>=1)way.push(x);
+ let h='';const all=[...Array(31)].map((_,i)=>i+1).sort((a,b)=>way.includes(a)-way.includes(b)||(a==on)-(b==on));
+ for(const n of all){const p=P[n],c=[p.q?'q':p.v?'v':'',way.includes(n)?'way':'',n==cur?'on':'',sure&&(p.q||p.v)?'off':''].join(' ');
+  h+=`<g data-n="${n}" class="${c}" role="button" tabindex="0" aria-label="${name(n)}, ${p.r}"><path d="${seg(n)}" fill="${n==1?'#fffdf7':n>>gen(n)-1==2?'var(--dad)':'var(--mom)'}"/>${label(n)}</g>`}
+ $('fan').innerHTML=h};
+const chip=(k,cap)=>`<button data-go="${k}">${name(k)}<small>${cap}</small></button>`;
+const HOME={n:'Большая семья',s:'',t:'Здесь собраны рассказы, фотографии и документы двух линий: Тележенко из сибирской Ксеньевки и Щербаковых, чьи корни в Кропоткине. Они сошлись, когда поженились Дмитрий и Марина.',g:[['fontan.jpg','Все вместе у фонтана'],['semya.jpg','Полина, Максим, Марина, Наталья и Дмитрий'],['kover-cvet.jpg','Сергей, Наталья, Игорь и Марина'],['rodnya.jpg','Вся родня в сборе'],['shary.jpg','Праздник с шарами'],['nikolay.jpg','Николай Петрович, апрель 2025. Фото: Минтруда Омской области']]};
+const card=()=>cur===0?HOME:P[cur];
+const drawPanel=()=>{const p=card(),n=+cur;let k='';
+ if(cur!==0)
+ if(n){if(n<16)k+=chip(2*n,'отец')+chip(2*n+1,'мать');if(n>1)k+=chip(n>>1,n<4?'дети':n>>1&1?'дочь':'сын')}else k+=chip(p.a,+p.a?'в веере':'отец');
+ for(const x in P)if(!+x&&P[x].a==cur)k+=chip(x,P[x].r);
+ const way=[];if(n)for(let x=n;x>0;x>>=1)way.push(P[x].q?'?':first(P[x]));
+ $('panel').innerHTML=`${p.r?`<div class="rel">${p.r}${p.v?', версия':''}</div>`:''}<h3>${p.q?'Имя неизвестно':p.n}</h3>${p.s?`<div>${p.s}</div>`:''}${p.y?`<p><b>${p.y}</b></p>`:''}${p.g?`<figure id="ph"></figure>`:''}<p>${p.t}</p>${way.length>2?`<p class="note">${side(n)}: ${way.join(' → ')}</p>`:''}<div class="kin">${k}</div>`};
+const photo=i=>{const g=card().g;if(!g)return;const [f,c,v]=g[i];
+ $('ph').innerHTML=(v?`<video src="${v}" poster="${v=='gory.mp4'?'poster.jpg':f}" controls playsinline preload="none" aria-label="${c}"></video>`:`<img src="${f}" alt="${c||card().n}">`)+`${c?`<figcaption>${c}</figcaption>`:''}`+(g.length>1?`<div class="th">${g.map((x,k)=>`<button data-ph="${k}" aria-pressed="${k==i}" aria-label="Фото ${k+1} из ${g.length}"><img src="${x[0]}" alt="">${x[2]?'<span>▶</span>':''}</button>`).join('')}</div>`:'')};
+$('panel').addEventListener('click',e=>{const b=e.target.closest('[data-ph]');if(b){const i=b.dataset.ph;photo(i);$('ph').querySelector(`[data-ph="${i}"]`).focus()}});
+const go=(k,scroll)=>{cur=k===0?0:+k||k;drawFan();drawPanel();photo(0);if(scroll)$('tree').scrollIntoView()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){$('hits').innerHTML='';go(b.dataset.go,!b.closest('#tree'))}else if(!e.target.closest('.find'))$('hits').innerHTML=''});
+$('fan').addEventListener('click',e=>{const g=e.target.closest('[data-n]');if(g)go(g.dataset.n)});
+$('fan').addEventListener('keydown',e=>{const g=e.target.closest('[data-n]');if(g&&(e.key=='Enter'||e.key==' ')){e.preventDefault();const n=g.dataset.n;go(n);$('fan').querySelector(`[data-n="${n}"]`).focus()}});
+$('sure').onclick=e=>{sure=!sure;e.currentTarget.setAttribute('aria-pressed',sure);drawFan()};
+$('q').oninput=e=>{const v=e.target.value.trim().toLowerCase().replaceAll('ё','е');const m=v?Object.keys(P).filter(k=>!P[k].q&&[P[k].n,P[k].s,P[k].f,P[k].t].join(' ').toLowerCase().replaceAll('ё','е').includes(v)):[];
+ $('hits').innerHTML=!v?'':m.length?m.map(k=>chip(k,P[k].r)).join(''):'<p>Никого не нашлось</p>'};
+$('q').onkeydown=e=>{if(e.key=='Enter')$('hits').querySelector('button')?.click();if(e.key=='Escape')$('hits').innerHTML=''};
+small.addEventListener('change',drawFan);
+$('field').innerHTML='<path fill="var(--f1)" d="M0 0H1200V120H0z"/>'+[...Array(13)].map((_,i)=>{const x=i*200-600;return`<path fill="var(--f2)" d="M${380+i*12} 0h6L${x+110} 120H${x}z"/>`}).join('')+'<path fill="var(--f2)" d="M0 112H1200V120H0z"/>';
+// годы
+const Y=[['pan',1897,1945],[16,1907,1991],[26,1910,1943],[8,1928,2025],[6,1957],[7,1960],['ser',1980],['max',2004],['pol',2008]],A=1895,Z=2026,pc=y=>(y-A)/(Z-A)*100;
+const word=n=>n%10==1&&n%100!=11?'год':n%10>1&&n%10<5&&(n%100<12||n%100>14)?'года':'лет';
+const E={1895:'Переселенцы основали Ксеньевку.',1928:'В Ксеньевке родился Николай Петрович.',1941:'Началась война. Николаю 13 лет.',1943:'Погиб Гавриил Нечитайло. Николаю 15 лет.',1944:'Пётр Васильевич взял «языка» у Нарева.',1945:'Конец войны.',1957:'Родился Игорь.',1960:'Родилась Наталья.',1980:'Родился Сергей.',1987:'Николай Петрович получил орден Отечественной войны.',2004:'В Волгограде родился Максим.',2008:'Родилась Полина.',2015:'Родные приезжали в гости к Николаю Петровичу.',2021:'Дмитрий, Максим и Полина в Архызе.',2022:'Максим окончил школу.',2025:'Не стало Николая Петровича и Александра Николаевича.'};
+$('life').innerHTML=Y.map(([k,a,b],i)=>`<button data-go="${k}">${first(P[k])}${P[k].v?' (версия)':''}<small id="g${i}"></small></button><div class="track" id="t${i}"><i style="left:${pc(a)}%;width:${pc(b||Z)-pc(a)}%"></i></div>`).join('');
+const year=()=>{const y=+$('yr').value;$('yo').textContent=y;$('life').style.setProperty('--x',pc(y)+'%');let c=0;
+ Y.forEach(([k,a,b],i)=>{const t=$('t'+i),l=y>=a&&y<=(b||Z),s=$('g'+i);t.classList.toggle('live',l);c+=l;const g=y-a;s.textContent=l&&g?g+' '+word(g):l?'родился':'';if(l&&!g&&(k==7||k=='pol'))s.textContent='родилась';});
+ $('say').textContent=(E[y]?E[y]+' ':'')+(c?`Из тех, чьи годы известны, в этом году жили: ${c}.`:'Из тех, чьи годы известны, ещё никто не родился.')};
+$('yr').oninput=year;
+// места
+const S=[['Петрозаводск',[6],'Здесь, вероятно, прошло детство Игоря.'],['Черноерковская',[26],'По донесению, рядом, у хутора Черноерковского, в марте 1943 года погиб Гавриил Нечитайло.'],['Молодогвардейск',[14],'Отсюда, вероятно, родом Борис Маляренко.'],['Кропоткин',[7,13,15,30,31],'Главный город линии Щербаковых. Здесь у машиниста Михаила Иващенко был свой дом, здесь дружили Лидия и Галина и росла Наталья.'],['Волгоград',['max'],'Здесь родился Максим.'],['Ксеньевка и Исилькуль',[8,2,16],'Сибирское гнездо Тележенко. Ксеньевку основали в 1895 году переселенцы из Полтавской губернии. Были ли среди них наши предки, пока неизвестно.'],['БАМ',[4,5],'На этой стройке, вроде бы, познакомились Александр и Татьяна.']];
+$('line').insertAdjacentHTML('beforeend',S.map((s,i)=>`<button data-s="${i}" aria-pressed="false">${s[0]}</button>`).join(''));
+let st=3;const place=()=>{const s=S[st];$('line').querySelectorAll('[data-s]').forEach((b,i)=>b.setAttribute('aria-pressed',i==st));
+ $('loco').style.transform=`translateX(${$('line').clientWidth/7*(st+.5)-46}px)`;
+ $('pl').innerHTML=`<h3>${s[0]}</h3><p>${s[2]}</p><div class="kin">${s[1].map(k=>chip(k,P[k].r)).join('')}</div>`};
+$('line').onclick=e=>{const b=e.target.closest('[data-s]');if(b){st=+b.dataset.s;place();seen()}};
+const seen=()=>{const l=$('line');l.parentElement.scrollLeft=l.clientWidth/7*(st+.5)-l.parentElement.clientWidth/2};
+const ro=new ResizeObserver(()=>{place();seen()});ro.observe($('line'));
+// вопросы
+const Q=[['Был ли отцом Николая Пётр Васильевич','Знать могут Дмитрий и Любовь.','Как звали деда твоего отца? Пётр Васильевич? Он воевал?'],['Жена Николая Петровича','Знать могут Дмитрий и Любовь.','Как звали маму Александра и Любови и какая у неё была девичья фамилия?'],['Родители Татьяны','Знает сама Татьяна Михайловна.','Откуда ты родом, как отчество твоего отца Михаила и как звали твою маму?'],['Отчество Валентина Щербакова','Знает Игорь Валентинович.','Как отчество твоего отца Валентина, какого он года и откуда родом?'],['Отец Галины','Знает Игорь Валентинович.','Дед Гавриил Нечитайло погиб на войне в 1943 году? Бабушку звали Зинаида Петровна?']];
+$('ask').innerHTML=Q.map((q,i)=>`<li><b>${q[0]}</b><span>${q[1]}</span><span>«${q[2]}»</span><button data-c="${i}">Скопировать вопрос</button></li>`).join('');
+$('ask').onclick=async e=>{const b=e.target.closest('[data-c]');if(!b)return;try{await navigator.clipboard.writeText(Q[b.dataset.c][2]);b.textContent='Скопировано'}catch{b.textContent='Не вышло, выдели текст'}setTimeout(()=>b.textContent='Скопировать вопрос',1800)};
+const GN=[['Младшие',['max','pol','liz']],['Родители и их братья',[2,3,'ser']],['Деды и бабушки',[4,5,6,7,'lub','sib']],['Прадеды и прабабушки',[8,10,12,13,14,15,'alm']],['Самые старшие',[16,'pan',26,27,30,31,28]]];
+const AV={max:'max',pol:'pol2',liz:'liz',2:'dim',4:'ale',3:'mar2',ser:'ser',6:'igo',7:'nat',8:'nik',alm:'alm',12:'val',13:'gal',27:'zin'},DAD=[2,4,5,8,10,16,'max','pol','lub','pan'];
+$('gens').innerHTML=GN.map(([t,l])=>`<div class="gen"><h3>${t}</h3><div class="ppl">${l.map(k=>`<button data-go="${k}"><span class="pic" style="background:var(--${DAD.includes(k)?'dad':'mom'})">${AV[k]?`<img src="a_${AV[k]}.jpg" alt="">`:first(P[k])[0]}</span>${P[k].n}<small>${P[k].s}${P[k].v?', версия':''}</small></button>`).join('')}</div></div>`).join('');
+go(0);year();place();
+}</script>
+</body></html>
